@@ -1,0 +1,1 @@
+Hello, I see you have forked my repo AndroidLabs. If you are using it for reference that is great but I would kindly ask you to avoid plagarism and not submit my code as your own. Thanks!
